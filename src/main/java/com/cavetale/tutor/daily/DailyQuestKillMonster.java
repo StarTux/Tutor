@@ -82,7 +82,6 @@ public final class DailyQuestKillMonster extends DailyQuest<DailyQuestKillMonste
     public void onGenerate(final String name) {
         details.target = TargetMob.valueOf(name.toUpperCase());
         this.total = details.target.total;
-        if (total > 1) total += random.nextInt(3) * details.target.total;
     }
 
     @Override
